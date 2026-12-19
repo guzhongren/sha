@@ -54,7 +54,7 @@
     "astro-icon": "^1.2.0",
     "echarts": "^6.1.0",
     "gemoji": "^8.1.0",
-    "mermaid": "^12.3.0",
+    "mermaid": "^13.0.0",
     "pagefind": "^1.6.0",
     "remark-gemoji": "^8.0.0"
   },
